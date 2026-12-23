@@ -1,9 +1,6 @@
-## Hi 👋, I’m Safar Hashim
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/afterlight-still.svg">
+  <img src="./assets/afterlight.svg" width="100%" alt="Safar Hashim. First-year B.Tech student in AI and ML. Software, Android, art, photography and visual design.">
+</picture>
 
-I’m a BTech student specializing in Artificial Intelligence and Machine Learning, focused on building practical projects and strengthening my fundamentals through hands-on development. I enjoy working on ideas that emphasize problem-solving, clean code, and real-world relevance.
-
-My primary programming language is Python, which I use for data handling, problem-solving, and exploring machine learning concepts. I am building a strong foundation in AI and ML by applying theoretical concepts through small, incremental projects. I use Git and GitHub for version control and collaboration.
-
-Currently, I’m focused on improving my problem-solving skills, deepening my understanding of artificial intelligence and machine learning, and working on projects that bridge theory with practical implementation.
-
-I’m open to learning opportunities, collaborations, and contributing to meaningful projects.
+<a href="https://github.com/safarhashim007/Chandra" title="CHANDRA · Last push 2026-09-20 UTC"><img width="100%" src="./assets/chandra.svg" alt="CHANDRA — Lunar image correspondence and registration. View the GitHub repository."></a>

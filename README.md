@@ -1,16 +1,7 @@
-<picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/ticker-still.svg">
-  <img src="./assets/ticker.svg" width="100%" alt="95 contributions, 24 active days, 3-day longest streak over the past year.">
-</picture>
+<p align="center"><picture><source media="(max-width: 760px)" srcset="./assets/activity-small.svg"><img width="96%" src="./assets/activity.svg" alt="91 contributions over the past year, 23 active days, peak of 17 on 2026-08-17, longest streak of 3 days."></picture></p>
 
-<a href="https://github.com/safarhashim007/Chandra"><img src="./assets/lunar.svg" width="100%" alt="CHANDRA. Matching the same lunar terrain under different light. View repository."></a>
+<p align="center"><a href="https://github.com/safarhashim007/KitchenFlow"><picture><source media="(max-width: 760px)" srcset="./assets/link-0-small.svg"><img width="96%" src="./assets/link-0.svg" alt="KitchenFlow — Restaurant ordering"></picture></a></p>
 
-<img src="./assets/calendar.svg" width="100%" alt="Public GitHub activity from 2025-12-21 through 2026-12-24">
+<p align="center"><a href="https://github.com/safarhashim007/Parking-System"><picture><source media="(max-width: 760px)" srcset="./assets/link-1-small.svg"><img width="96%" src="./assets/link-1.svg" alt="EZPark — Parking management"></picture></a></p>
 
-<img src="./assets/figures.svg" width="100%" alt="95 contributions. Peak of 17 on 2026-08-17. Longest streak of 3 days. 24 active days.">
-
-<a href="https://github.com/safarhashim007/KitchenFlow"><img src="./assets/link-0.svg" width="100%" alt="KitchenFlow — Restaurant ordering"></a>
-
-<a href="https://github.com/safarhashim007/Parking-System"><img src="./assets/link-1.svg" width="100%" alt="EZPark — Parking management"></a>
-
-<sub>Inspired by [thebedroomprogrammer](https://github.com/thebedroomprogrammer)</sub>
+<p align="center"><sub>Inspired by <a href="https://github.com/thebedroomprogrammer">thebedroomprogrammer</a></sub></p>

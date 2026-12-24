@@ -1,0 +1,21 @@
+{
+  "login": "safarhashim007",
+  "feature": "Chandra",
+  "title": "CHANDRA",
+  "caption": [
+    "Matching the same lunar terrain",
+    "under different light."
+  ],
+  "links": [
+    {
+      "label": "KitchenFlow",
+      "detail": "Restaurant ordering",
+      "url": "https://github.com/safarhashim007/KitchenFlow"
+    },
+    {
+      "label": "EZPark",
+      "detail": "Parking management",
+      "url": "https://github.com/safarhashim007/Parking-System"
+    }
+  ]
+}
